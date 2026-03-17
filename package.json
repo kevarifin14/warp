@@ -1,0 +1,14 @@
+{
+  "name": "warp-cli",
+  "version": "1.0.0",
+  "description": "Cross-chain bridge and swap CLI powered by MoonPay",
+  "main": "index.js",
+  "bin": {
+    "warp": "./index.js"
+  },
+  "scripts": {
+    "start": "node index.js"
+  },
+  "keywords": ["bridge", "swap", "cross-chain", "cli", "moonpay"],
+  "license": "MIT"
+}
